@@ -11,6 +11,7 @@
     <script src="./js/index.js" defer></script>
 </head>
 <body>
+    <!-- 메뉴 -->
     <div class="nav-toggle" id="nav-toggle">
         <i class="uil uil-bars"></i>
     </div>
@@ -18,7 +19,7 @@
     <aside class="sidebar" id="sidebar">
         <nav class="nav">
             <div class="nav-logo">
-                <a href="#" class="nav-logo-text">M</a>
+                <a href="Home" class="nav-logo-text">K</a>
             </div>
 
             <div class="nav-menu">
@@ -31,17 +32,13 @@
                         <li class="nav-item">
                             <a href="#about" class="nav-link">About</a>
                         </li>
-
+<!-- 
                         <li class="nav-item">
                             <a href="#skills" class="nav-link">Skills</a>
-                        </li>
+                        </li> -->
 
                         <li class="nav-item">
                             <a href="#work" class="nav-link">Work</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a href="#services" class="nav-link">Services</a>
                         </li>
 
                         <li class="nav-item">
@@ -51,10 +48,6 @@
                 </div>
             </div>
 
-            <div class="btn-share">
-                <i class="uil uil-share-alt social-share"></i>
-            </div>
-
             <div class="nav-close" id="nav-close">
                 <i class="uil uil-times"></i>
             </div>
@@ -62,7 +55,7 @@
     </aside>
 
     <main class="main">
-        <div class="background-container">
+        <!-- HOME -->
         <section class="home" id="home">
             <div class="home-container container grid">
                 <img src="profile2.png" alt="" class="home-img">
@@ -80,7 +73,6 @@
                 <div class="my-info">
                     <div class="info-item">
                         <i class="uil uil-whatsapp info-icon"></i>
-
                         <div>
                             <h3 class="info-title">TEL</h3>
                             <span class="info-subtitle">010-3402-0619</span>
@@ -89,17 +81,32 @@
 
                     <div class="info-item">
                         <i class="uil uil-envelope-edit info-icon"></i>
-
                         <div>
                             <h3 class="info-title">Email</h3>
                             <span class="info-subtitle">kayeon3402@gmail.com</span>
                         </div>
                     </div>
+
+                    <div class="info-item">
+                        <i class="info-icon github-img"></i>
+                        <div>
+                            <h3 class="info-title">github</h3>
+                            <span class="info-subtitle"><a href="https://github.com/gayoming" target="_blank" title="새창열림(이가연 깃허브)">https://github.com/gayoming</a></span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="info-icon notion-img"></i>
+                        <div>
+                            <h3 class="info-title">Notion</h3>
+                            <span class="info-subtitle"><a href="https://www.notion.so/192ba3dfffda804097add8be89c8761b" title="새창열림(이가연 노션)" target="_blank">https://www.notion.so/</a></span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-        </div>
 
+        <!-- ABOUT ME -->
         <section class="about section" id="about">
             <h2 class="section-title" data-heading="My Intro">About me</h2>
 
@@ -112,55 +119,166 @@
 
                     <div class="about-info">
                         <div class="about-box">
-                            <i class="uil uil-award about-icon"></i>
-                            <h3 class="about-title">Experience</h3>
-                            <span class="about-subtitle">1 Years</span>
+                            <i class="uil uil-calendar-alt about-icon"></i>
+                            <h3 class="about-title">BIRTH</h3>
+                            <span class="about-subtitle">1998.06.19 (만 27세)</span>
                         </div>
 
                         <div class="about-box">
-                            <i class="uil uil-suitcase-alt about-icon"></i>
-                            <h3 class="about-title">Completed</h3>
-                            <span class="about-subtitle">60 + Projects</span>
+                            <i class="uil uil-map-marker about-icon"></i>
+                            <h3 class="about-title">거주지</h3>
+                            <span class="about-subtitle">경기도 용인시 / 경기도 고양시 일산동구</span>
                         </div>
-
-                        <div class="about-box">
-                            <i class="uil uil-headphones-alt about-icon"></i>
-                            <h3 class="about-title">Support</h3>
-                            <span class="about-subtitle">Online 24/7</span>
-                        </div>
-                    </div>
-
-                    <a href="#contact" class="button"><i class="uil uil-navigator button-icon"></i>Contact me</a>
+                    </div>    
                 </div>
             </div>
         </section>
 
+        <section class="services section">
+            <h2 class="section-title">qualifications</h2>
+
+            <div class="services-container container grid">
+
+                <div class="services-content">
+                    <div>
+                        <i class="uil uil-arrow services-icon"></i>
+                        <h3 class="services-title">웹디자인 <br> 기능사</h3>
+                    </div>
+
+                    <span class="services-button">
+                        View More <i class="uil uil-arrow-right services-button-icon"></i>
+                    </span>
+
+                    <div class="services-modal">
+                        <div class="services-modal-content">
+                            <i class="uil uil-times services-modal-close"></i>
+
+                            <h3 class="services-modal-title">웹디자인기능사</h3>
+                            <p class="services-modal-description">산업통상자원부 국가기술자격증</p>
+
+                            <ul class="services-modal-services grid">
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">자격번호 24402020556C</p>
+                                </li>
+
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">컴퓨터 관련 필기 시험</p>
+                                </li>
+
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">웹 페이지 제작 실기</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-content">
+                    <div>
+                        <i class="uil uil-web-grid services-icon"></i>
+                        <h3 class="services-title">GTQ <br> 1급</h3>
+                    </div>
+
+                    <span class="services-button">
+                        View More <i class="uil uil-arrow-right services-button-icon"></i>
+                    </span>
+
+                    <div class="services-modal">
+                        <div class="services-modal-content">
+                            <i class="uil uil-times services-modal-close"></i>
+
+                            <h3 class="services-modal-title">GTQ 1급</h3>
+                            <p class="services-modal-description">한국생산성본부</p>
+
+                            <ul class="services-modal-services grid">
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">DATE. 2024.04.12</p>
+                                </li>
+
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">등록번호 GA10124103059101</p>
+                                </li>
+
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">Adobe PHOTOSHOP</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-content">
+                    <div>
+                        <i class="uil uil-edit services-icon"></i>
+                        <h3 class="services-title">SMAT <br> 서비스 경영</h3>
+                    </div>
+
+                    <span class="services-button">
+                        View More <i class="uil uil-arrow-right services-button-icon"></i>
+                    </span>
+
+                    <div class="services-modal">
+                        <div class="services-modal-content">
+                            <i class="uil uil-times services-modal-close"></i>
+
+                            <h3 class="services-modal-title">SMAT 서비스 경영 3급 (실무자)</h3>
+                            <p class="services-modal-description">한국생산성본부</p>
+
+                            <ul class="services-modal-services grid">
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">DATE 2020.07.08</p>
+                                </li>
+
+                                
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">등록번호 MASM320316131825</p>
+                                </li>
+                                
+                                <li class="services-modal-service">
+                                    <i class="uil uil-check-circle services-modal-icon"></i>
+                                    <p class="services-modal-info">커뮤니케이션, 서비스 관련 자격증으로 타 팀과의 협업에 도움이 되었습니다.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUALIFICATION -->
         <section class="qualification section">
             <h2 class="section-title" data-heading="My Journey">Qualifications</h2>
-
             <div class="qualification-container container grid">
+
                 <div class="education">
                     <h3 class="qualification-title"><i class="uil uil-graduation-cap"></i>Education</h3>
 
                     <div class="timeline">
                         <div class="timeline-item">
                             <div class="circle-dot"></div>
-                            <h3 class="timeline-title">XYZ University (Sometown, NJ)</h3>
-                            <p class="timeline-text">BFA in Graphic Design</p>
-                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2011 - 2013</span>
+                            <h3 class="timeline-title">한국 방송통신대학교</h3>
+                            <p class="timeline-text">컴퓨터 과학과</p>
+                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2025 - 재학중(3학년)</span>
                         </div>
 
                         <div class="timeline-item">
                             <div class="circle-dot"></div>
-                            <h3 class="timeline-title">ABC University (Sometown. NJ)</h3>
-                            <p class="timeline-text">Diploma in Web Design</p>
-                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2013 - 2015</span>
+                            <h3 class="timeline-title">수원과학대학교</h3>
+                            <p class="timeline-text">호텔관광서비스학과 <br> 4.18/5 전문학사 졸업</p>
+                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2018 - 2021</span>
                         </div>
 
                         <div class="timeline-item">
                             <div class="circle-dot"></div>
-                            <h3 class="timeline-title">KLM University (Sometown, NJ)</h3>
-                            <p class="timeline-text">BS in Web Development</p>
+                            <h3 class="timeline-title">죽전고등학교 졸업</h3>
                             <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2015 - 2017</span>
                         </div>
                     </div>
@@ -172,322 +290,140 @@
                     <div class="timeline">
                         <div class="timeline-item">
                             <div class="circle-dot"></div>
-                            <h3 class="timeline-title">Copalopa Inc. (Sometown, NJ)</h3>
-                            <p class="timeline-text">Lead / Senior UX Designer</p>
-                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2018 - Present</span>
+                            <h3 class="timeline-title">엔레드</h3>
+                            <p class="timeline-text">웹 퍼블리셔 / SKT CS 운영 <br> 회사 경영난으로 인한 퍼블팀 해체로 퇴사</p>
+                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2024 - 2025</span>
                         </div>
 
                         <div class="timeline-item">
                             <div class="circle-dot"></div>
-                            <h3 class="timeline-title">Gabogle Inc. (Somwtown, NJ)</h3>
-                            <p class="timeline-text">Web site / UX Designer</p>
-                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2015 - 2018</span>
+                            <h3 class="timeline-title">엔에드에이</h3>
+                            <p class="timeline-text">블로그 마케팅</p>
+                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2022 - 2024</span>
                         </div>
 
                         <div class="timeline-item">
                             <div class="circle-dot"></div>
-                            <h3 class="timeline-title">Copalopa Inc. (Sometown, NJ)</h3>
-                            <p class="timeline-text">Junior UX Designer</p>
-                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2013 - 2015</span>
+                            <h3 class="timeline-title">BR 코리아</h3>
+                            <p class="timeline-text">현장 매니저</p>
+                            <span class="timeline-date"><i class="uil uil-calendar-alt"></i>2021 - 2022</span>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-
-        <section class="skills section" id="skills">
-            <h2 class="section-title" data-heading="My Abilities">My Experience</h2>
-
-            <div class="skills-container container grid">
-                <div class="skills-tabs">
-                    <div class="skills-header skills-active" data-target="#frontend">
-                        <i class="uil uil-brackets-curly skills-icon"></i>
-
-                        <div>
-                            <h1 class="skills-title">Frontend Developer</h1>
-                            <span class="skills-subtitle">More than 4 years</span>
-                            
-                        </div>
-
-                        <i class="uil uil-angle-down skills-arrow"></i>
-                    </div>
-
-                    <div class="skills-header" data-target="#design">
-                        <i class="uil uil-swatchbook skills-icon"></i>
-
-                        <div>
-                            <h1 class="skills-title">UI / UX Design</h1>
-                            <span class="skills-subtitle">More than 5 years</span>
-                            
-                        </div>
-
-                        <i class="uil uil-angle-down skills-arrow"></i>
-                    </div>
-
-                    <div class="skills-header" data-target="#backend">
-                        <i class="uil uil-server-network skills-icon"></i>
-
-                        <div>
-                            <h1 class="skills-title">Backend Developer</h1>
-                            <span class="skills-subtitle">More than 2 years</span>
-
-                        </div>
-
-                        <i class="uil uil-angle-down skills-arrow"></i>
-                    </div>
-                </div>
-
-                <div class="skills-content">
-                    <div class="skills-group skills-active" data-content id="frontend">
-                        <div class="skills-list grid">
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">HTML</h3>
-                                    <span class="skills-number">90%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 90%;"></span>
-                                </div>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">CSS</h3>
-                                    <span class="skills-number">80%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 80%;"></span>
-                                </div>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">Javascript</h3>
-                                    <span class="skills-number">60%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 60%;"></span>
-                                </div>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">React</h3>
-                                    <span class="skills-number">85%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 85%;"></span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="skills-group" data-content id="design">
-                        <div class="skills-list grid">
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">Figma</h3>
-                                    <span class="skills-number">90%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 90%;"></span>
-                                </div>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">Sketch</h3>
-                                    <span class="skills-number">80%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 80%;"></span>
-                                </div>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">PhotoShop</h3>
-                                    <span class="skills-number">70%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 70%;"></span>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <div class="skills-group" data-content id="backend">
-                        <div class="skills-list grid">
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">PHP</h3>
-                                    <span class="skills-number">80%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 80%;"></span>
-                                </div>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">Python</h3>
-                                    <span class="skills-number">80%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 80%;"></span>
-                                </div>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">MySQL</h3>
-                                    <span class="skills-number">70%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 70%;"></span>
-                                </div>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-titles">
-                                    <h3 class="skills-name">Firebase</h3>
-                                    <span class="skills-number">75%</span>
-                                </div>
-
-                                <div class="skills-bar">
-                                    <span class="skills-percentage" style="width: 75%;"></span>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
+            <div class="button-wrap">
+                <a href="#contact" class="button"><i class="uil uil-navigator button-icon"></i>Contact me</a>
             </div>
         </section>
 
+        <!-- RECENT WORK -->
         <section class="work section" id="work">
             <h2 class="section-title" data-heading="My Portfolio">Recent Works</h2>
 
             <div class="work-filters">
                 <span class="work-item active-work" data-filter="all">All</span>
-                <span class="work-item" data-filter=".web">Web</span>
-                <span class="work-item" data-filter=".app">App</span>
-                <span class="work-item" data-filter=".design">Design</span>
+                <span class="work-item" data-filter=".clone">CLONE</span>
+                <span class="work-item" data-filter=".mobile">MOBILE</span>
+                <span class="work-item" data-filter=".web">WEB</span>
             </div>
 
             <div class="work-container container grid">
-                <div class="work-card mix web">
-                    <img src="https://i.postimg.cc/43Th5VXJ/work-1.png" alt="" class="work-img">
-                    <h3 class="work-title">Web Design</h3>
+                <div class="work-card mix clone">
+                    <img src="./tworld_clone.png" alt="" class="work-img">
+                    <h3 class="work-title">CLONE</h3>
                     <span class="work-button">Demo<i class="uil uil-arrow-right work-button-icon"></i></span>
 
                     <div class="portfolio-item-details">
-                        <h3 class="details-title">The services we provide for design</h3>
-                        <p class="details-description">Two smartphones displaying a sleek, dark-themed dashboard interface</p>
+                        <h3 class="details-title">SKT world 클론 사이트</h3>
+                        <p class="details-description">T world 메인 홈페이지 클론 사이트 입니다.</p>
                         <ul class="details-info">
-                            <li>Created - <span>22 Apr 2025</span></li>
-                            <li>Technologies - <span>html css</span></li>
-                            <li>Role - <span>frontend</span></li>
-                            <li>View - <span><a href="#">www.domain.com</a></span></li>
+                            <li>Created - <span>Dec 2024</span></li>
+                            <li>Technologies - <span>html css JS JQuery</span></li>
+                            <li>View - <span><a href="https://gayoming.github.io/t_world_main/" target="_blank" title="새창열림">https://gayoming.github.io/t_world_main/</a></span></li>
                         </ul>
                     </div>
                 </div>
 
-                <div class="work-card mix app">
-                    <img src="https://i.postimg.cc/sXLjnC5p/work-2.png" alt="" class="work-img">
-                    <h3 class="work-title">App Design</h3>
+                <div class="work-card mix mobile">
+                    <img src="./t-my_mobile.png" alt="" class="work-img">
+                    <h3 class="work-title">Mobile</h3>
                     <span class="work-button">Demo<i class="uil uil-arrow-right work-button-icon"></i></span>
 
                     <div class="portfolio-item-details">
-                        <h3 class="details-title">Mobile App Lanfing Design & App Maintain</h3>
-                        <p class="details-description">A stylish burger restaurant mobile app interface displayed on two smartphones</p>
+                        <h3 class="details-title">T world MY Page</h3>
+                        <p class="details-description">SKT 근무 당시 진행했던 my 페이지 개선 프로젝트입니다.(DEMO)</p>
                         <ul class="details-info">
-                            <li>Created - <span>15 Apr 2025</span></li>
-                            <li>Technologies - <span>html css</span></li>
-                            <li>Role - <span>frontend</span></li>
-                            <li>View - <span><a href="#">www.domain.com</a></span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="work-card mix design">
-                    <img src="https://i.postimg.cc/QNB1jXYZ/work-3.png" alt="" class="work-img">
-                    <h3 class="work-title">Brand Design</h3>
-                    <span class="work-button">Demo<i class="uil uil-arrow-right work-button-icon"></i></span>
-
-                    <div class="portfolio-item-details">
-                        <h3 class="details-title">Logo Design Creativity & Application</h3>
-                        <p class="details-description">Three smartphone screens displaying a beautifully designed travel booking application interface</p>
-                        <ul class="details-info">
-                            <li>Created - <span>10 Apr 2025</span></li>
-                            <li>Technologies - <span>html css</span></li>
-                            <li>Role - <span>frontend</span></li>
-                            <li>View - <span><a href="#">www.domain.com</a></span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="work-card mix app">
-                    <img src="https://i.postimg.cc/s2DGqyG8/work-4.png" alt="" class="work-img">
-                    <h3 class="work-title">App Design</h3>
-                    <span class="work-button">Demo<i class="uil uil-arrow-right work-button-icon"></i></span>
-
-                    <div class="portfolio-item-details">
-                        <h3 class="details-title">Mobile App Landing Design & Services</h3>
-                        <p class="details-description">Modern workout website interface design featuring a bold and energetic visual layout</p>
-                        <ul class="details-info">
-                            <li>Created - <span>4 Apr 2025</span></li>
-                            <li>Technologies - <span>html css</span></li>
-                            <li>Role - <span>frontend</span></li>
-                            <li>View - <span><a href="#">www.domain.com</a></span></li>
+                            <li>Created - <span>Nov 2024</span></li>
+                            <li>Technologies - <span>html css JQuery</span></li>
+                            <li>View - <span><a href="https://gayoming.github.io/t_data_pratice/" target="_blank" title="새창열림">https://gayoming.github.io/t_data_pratice/</a></span></li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="work-card mix web">
-                    <img src="https://i.postimg.cc/TYVyPhrF/work-5.png" alt="" class="work-img">
-                    <h3 class="work-title">Brand Design</h3>
+                    <img src="./t-card_web.png" alt="" class="work-img">
+                    <h3 class="work-title">Web</h3>
                     <span class="work-button">Demo<i class="uil uil-arrow-right work-button-icon"></i></span>
 
                     <div class="portfolio-item-details">
-                        <h3 class="details-title">Design for Technology & Services</h3>
-                        <p class="details-description">An app design that is clean, functional, and ideal for gamers looking to manage their digital assets and purchases</p>
+                        <h3 class="details-title">Tworld 혜택 페이지</h3>
+                        <p class="details-description">SKT 근무 당시 직접 제작한 신규 웹 페이지입니다. (DEMO)</p>
                         <ul class="details-info">
-                            <li>Created - <span>28 Mar 2025</span></li>
-                            <li>Technologies - <span>html css</span></li>
-                            <li>Role - <span>frontend</span></li>
-                            <li>View - <span><a href="#">www.domain.com</a></span></li>
+                            <li>Created - <span>Nov 2024</span></li>
+                            <li>Technologies - <span>html css JQuery</span></li>
+                            <li>View - <span><a href="https://gayoming.github.io/t_boon/" target="_blank" title="새창열림">https://gayoming.github.io/t_boon/</a></span></li>
                         </ul>
                     </div>
                 </div>
 
-                <div class="work-card mix design">
-                    <img src="https://i.postimg.cc/wMdqKcbv/work-6.png" alt="" class="work-img">
-                    <h3 class="work-title">Web Design</h3>
+                <div class="work-card mix clone">
+                    <img src="./naver_clone.png" alt="" class="work-img">
+                    <h3 class="work-title">CLONE</h3>
                     <span class="work-button">Demo<i class="uil uil-arrow-right work-button-icon"></i></span>
 
                     <div class="portfolio-item-details">
-                        <h3 class="details-title">App for Technology & Services</h3>
-                        <p class="details-description">An app design that is clean and modern, making food browsing and ordering easy</p>
+                        <h3 class="details-title">NAVER 클론 페이지</h3>
+                        <p class="details-description">시멘틱 구조, CSS 연습을 위한 클론 페이지 입니다.</p>
                         <ul class="details-info">
-                            <li>Created - <span>20 Mar 2025</span></li>
-                            <li>Technologies - <span>html css</span></li>
-                            <li>Role - <span>frontend</span></li>
-                            <li>View - <span><a href="#">www.domain.com</a></span></li>
+                            <li>Created - <span>Jan 2025</span></li>
+                            <li>Technologies - <span>html css JS</span></li>
+                            <li>View - <span><a href="https://gayoming.github.io/naver_clone/" target="_blank" title="새창열림">https://gayoming.github.io/naver_clone/</a></span></li>
                         </ul>
                     </div>
                 </div>
+
+                <div class="work-card mix clone">
+                    <img src="./hansole_clone.png" alt="" class="work-img">
+                    <h3 class="work-title">CLONE</h3>
+                    <span class="work-button">Demo<i class="uil uil-arrow-right work-button-icon"></i></span>
+
+                    <div class="portfolio-item-details">
+                        <h3 class="details-title">한솔 클론 페이지</h3>
+                        <p class="details-description">시멘틱 구조, CSS 연습을 위한 클론 페이지 입니다.</p>
+                        <ul class="details-info">
+                            <li>Created - <span>Nov 2024</span></li>
+                            <li>Technologies - <span>html css</span></li>
+                            <li>View - <span><a href="https://gayoming.github.io/hansol/" target="_blank" title="새창열림">https://gayoming.github.io/hansol/</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card mix mobile">
+                    <img src="./todo_mobile.png" alt="" class="work-img">
+                    <h3 class="work-title">Mobile</h3>
+                    <span class="work-button">Demo<i class="uil uil-arrow-right work-button-icon"></i></span>
+
+                    <div class="portfolio-item-details">
+                        <h3 class="details-title">TODO list</h3>
+                        <p class="details-description">날씨 API와 로컬스토리지를 통한 로그인 JS 연습을 위한 반응형 TODO LIST 입니다. 부가적으로 랜덤 글귀와 배경을 적용하였습니다.</p>
+                        <ul class="details-info">
+                            <li>Created - <span>Jun 2025</span></li>
+                            <li>Technologies - <span>html css JS</span></li>
+                            <li>View - <span><a href="https://gayoming.github.io/chrome_practice/" target="_blank" title="새창열림">https://gayoming.github.io/chrome_practice/</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+                
             </div>
         </section>
 
@@ -498,6 +434,7 @@
                     <div class="pp-thumbnail">
                         <img src="https://i.postimg.cc/sXLjnC5p/work-2.png" alt="" class="portfolio-popup-img">
                     </div>
+
 
                     <div class="portfolio-popup-info">
                         <div class="portfolio-popup-subtitle">Featured - <span>Design</span></div>
@@ -517,176 +454,10 @@
             </div>
         </div>
 
-        <section class="services section" id="services">
-            <h2 class="section-title" data-heading="Services">What I Offer</h2>
-
-            <div class="services-container container grid">
-                <div class="services-content">
-                    <div>
-                        <i class="uil uil-web-grid services-icon"></i>
-                        <h3 class="services-title">Web <br> Designer</h3>
-                    </div>
-
-                    <span class="services-button">
-                        View More <i class="uil uil-arrow-right services-button-icon"></i>
-                    </span>
-
-                    <div class="services-modal">
-                        <div class="services-modal-content">
-                            <i class="uil uil-times services-modal-close"></i>
-
-                            <h3 class="services-modal-title">Web Designer</h3>
-                            <p class="services-modal-description">I offer services with more than 3 years of experience with quality work to clients and companies</p>
-
-                            <ul class="services-modal-services grid">
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">User Interface Development</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Web Page Development</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Interactive UX/UI Creations</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Company Brand Positioning</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Design and Mockup of products for companies</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="services-content">
-                    <div>
-                        <i class="uil uil-arrow services-icon"></i>
-                        <h3 class="services-title">UI/UX <br> Designer</h3>
-                    </div>
-
-                    <span class="services-button">
-                        View More <i class="uil uil-arrow-right services-button-icon"></i>
-                    </span>
-
-                    <div class="services-modal">
-                        <div class="services-modal-content">
-                            <i class="uil uil-times services-modal-close"></i>
-
-                            <h3 class="services-modal-title">UI/UX Designer</h3>
-                            <p class="services-modal-description">I offer services with more than 5 years of experience with quality work to clients and companies</p>
-
-                            <ul class="services-modal-services grid">
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Usability Testing</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">User Research</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Interaction Design</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Responsive Design</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Branding & Style Guides</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Accessibility</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">A/B Testing</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="services-content">
-                    <div>
-                        <i class="uil uil-edit services-icon"></i>
-                        <h3 class="services-title">Branding <br> Designer</h3>
-                    </div>
-
-                    <span class="services-button">
-                        View More <i class="uil uil-arrow-right services-button-icon"></i>
-                    </span>
-
-                    <div class="services-modal">
-                        <div class="services-modal-content">
-                            <i class="uil uil-times services-modal-close"></i>
-
-                            <h3 class="services-modal-title">Branding Designer</h3>
-                            <p class="services-modal-description">I offer services with more than 2 years of experience with quality work to clients and companies</p>
-
-                            <ul class="services-modal-services grid">
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Competitive Analysis</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Accessibility Design</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Project Management</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Iteration and Refinement</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Presenting Designs</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">User Research</p>
-                                </li>
-
-                                <li class="services-modal-service">
-                                    <i class="uil uil-check-circle services-modal-icon"></i>
-                                    <p class="services-modal-info">Surveys & Questionnaires</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        
 
         <section class="contact section" id="contact">
             <h2 class="section-title" data-heading="Get in Touch">Contact me</h2>
-
             <div class="contact-container container grid">
                 <div class="contact-content">
                     <div class="contact-info">
@@ -694,69 +465,40 @@
                             <i class="uil uil-envelope-edit contact-card-icon"></i>
                             <h3 class="contact-card-title">Email</h3>
                             <span class="contact-card-data">kayeon3402@gmail.com</span>
-                            <span class="contact-button">Write me <i class="uil uil-arrow-right contact-button-icon"></i></span>
+                            <a class="contact-button" href="mailto:kayeon3402@gmail.com">Write me <i class="uil uil-arrow-right contact-button-icon"></i></a>
+                        </div>
+        
+                        <div class="contact-card">
+                            <i class="uil uil-facebook-messenger contact-card-icon"></i>
+                            <h3 class="contact-card-title">GIT HUB</h3>
+                            <span class="contact-card-data">https://github.com/gayoming</span>
+                            <a class="contact-button" href="https://github.com/gayoming">To visit <i class="uil uil-arrow-right contact-button-icon"></i></a>
                         </div>
 
                         <div class="contact-card">
                             <i class="uil uil-whatsapp contact-card-icon"></i>
                             <h3 class="contact-card-title">TEL</h3>
-                            <span class="contact-card-data">01034020619</span>
-                            <span class="contact-button">Write me <i class="uil uil-arrow-right contact-button-icon"></i></span>
-                        </div>
-
-                        <div class="contact-card">
-                            <i class="uil uil-facebook-messenger contact-card-icon"></i>
-                            <h3 class="contact-card-title">GIT HUB</h3>
-                            <span class="contact-card-data">https://github.com/gayoming</span>
-                            <span class="contact-button">Write me <i class="uil uil-arrow-right contact-button-icon"></i></span>
+                            <span class="contact-card-data">010-3402-0619</span>
                         </div>
                     </div>
                 </div>
-
-                <div class="contact-content">
-                    <form action="" class="contact-form">
-                        <div class="input-container">
-                            <input type="text" class="input">
-                            <label for="">Username</label>
-                            <span>Username</span>
-                        </div>
-    
-                        <div class="input-container">
-                            <input type="email" class="input">
-                            <label for="">Email</label>
-                            <span>Email</span>
-                        </div>
-    
-                        <div class="input-container">
-                            <input type="tel" class="input">
-                            <label for="">Phone</label>
-                            <span>Phone</span>
-                        </div>
-    
-                        <div class="input-container textarea">
-                            <textarea name="" id="" class="input"></textarea>
-                            <label for="">Message</label>
-                            <span>Message</span>
-                        </div>
-    
-                        <button type="submit" class="button"><i class="uil uil-navigator button-icon"></i>Send Message</button>
-                    </form>
-                </div>
             </div>
-
         </section>
 
         <footer class="footer">
             <div class="footer-bg">
                 <div class="footer-container container grid">
                     <div>
-                        <h1 class="footer-title">Mariam</h1>
-                        <span class="footer-subtitle">Frontend Developer</span>
+                        <h1 class="footer-title">LEE KAYEUN</h1>
+                        <span class="footer-subtitle">WEB publisher</span>
                     </div>
 
                     <ul class="footer-links">
                         <li>
-                            <a href="#services" class="footer-links">Services</a>
+                            <a href="#home" class="footer-links">Home</a>
+                        </li>
+                        <li>
+                            <a href="#about" class="footer-links">about</a>
                         </li>
                         <li>
                             <a href="#work" class="footer-links">Work</a>
@@ -765,23 +507,9 @@
                             <a href="#contact" class="footer-links">Contact</a>
                         </li>
                     </ul>
-
-                    <div class="footer-socials">
-                        <a href="https://www.facebook.com" target="_blank" class="footer-social">
-                            <i class="uil uil-facebook-f"></i>
-                        </a>
-
-                        <a href="https://www.instagram.com" target="_blank" class="footer-social">
-                            <i class="uil uil-instagram"></i>
-                        </a>
-
-                        <a href="https://www.x.com" target="_blank" class="footer-social">
-                            <i class="uil uil-twitter"></i>
-                        </a>
-                    </div>
                 </div>
 
-                <p class="footer-copy">&#169; <a href="https://codepen.io/leonam-silva-de-souza">ULTRA CODE</a>. All rights reserved</p>
+                <p class="footer-copy"> Thanks for my visiting my Website <br> &#169;copyright 2025 LEE KAYEUN All right reserved.</p>
             </div>
         </footer>
     </main>

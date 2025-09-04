@@ -14,28 +14,6 @@ document.addEventListener("DOMContentLoaded", function() {
     type();
 });
 
-// Toggling Skill Tabs
-
-const tabs = document.querySelectorAll('[data-target]');
-const tabContent = document.querySelectorAll('[data-content]');
-
-tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-        const target = document.querySelector(tab.dataset.target);
-
-        tabContent.forEach(tabContents => {
-            tabContents.classList.remove('skills-active');
-        })
-
-        target.classList.add('skills-active');
-
-        tabs.forEach(tab => {
-            tab.classList.remove('skills-active');
-        })
-
-        tab.classList.add('skills-active');
-    })
-})
 
 //Mix it up Sorting
 
@@ -79,7 +57,7 @@ function portfolioItemDetails(portfolioItem) {
     document.querySelector('.portfolio-popup-body').innerHTML = portfolioItem.querySelector('.portfolio-item-details').innerHTML;
 }
 
-//Services Popup
+//qualifications Popup
 const modalViews = document.querySelectorAll('.services-modal');
 const modelBtns = document.querySelectorAll('.services-button');
 const modalCloses = document.querySelectorAll('.services-modal-close');
