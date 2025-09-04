@@ -147,7 +147,7 @@ button { cursor: pointer; }
 /* Main - Home */
 
 .main { margin-left: 100px; overflow-x: hidden;}
-.home { background: url("/profile2.png") no-repeat; background-size: auto; background-position: 80% center; height: 100vh; }
+.home { background: url("../img/profile2.png") no-repeat; background-size: auto; background-position: 80% center; height: 100vh; }
 .home-container { position: relative; height: 100%; align-items: center; }
 .home-img { display: none; }
 .home-title { font-size: var(--biggest-font-size); display: inline-block; overflow: hidden; white-space: nowrap; border-right: 2px solid var(--skin-color); animation: blink-caret 0.7s steps(1) infinite;}
@@ -168,8 +168,8 @@ button { cursor: pointer; }
     background-repeat: no-repeat;
     vertical-align: middle;
 }
-.info-icon.github-img { background-image: url(../github.png); }
-.info-icon.notion-img { background-image: url(../notion.png); }
+.info-icon.github-img { background-image: url(../img/github.png); }
+.info-icon.notion-img { background-image: url(../img/notion.png); }
 
 /* Main - About */
 
@@ -403,7 +403,7 @@ textarea.input { padding: 0.8rem 1.2rem; min-height: 140px; border-radius: .5rem
     .nav-toggle { display: flex; }
 
     .main { margin-left: 0; }
-
+    .my-info {display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
     .about-container { grid-template-columns: 1fr; row-gap: 2.5rem; }
     .about-img { width: 350px; }
     .about-data { text-align: center; }
@@ -436,7 +436,6 @@ textarea.input { padding: 0.8rem 1.2rem; min-height: 140px; border-radius: .5rem
     .services-content { padding: 3.5rem .5rem 1.25rem 1.5rem; }
     .services-icon { font-size: 1.5rem; }
 
-    /* .contact-container { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; } */
     .footer-container { grid-template-columns: repeat(2, 1fr); row-gap: 3rem; }
     .footer-socials { justify-self: start; }
     .footer-links { flex-direction: column; row-gap: 1.5rem; }
